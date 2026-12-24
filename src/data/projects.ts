@@ -19,6 +19,30 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "ecommerce-sales-bi-dashboard-powerbi",
+    title: "E-Commerce Sales & Business Intelligence Dashboard (Power BI)",
+    category: "Power BI · Business Intelligence",
+    status: "Completed",
+    summary: "Interactive Power BI dashboard analysing 1M+ e-commerce transactions with revenue, order, customer and product KPIs.",
+    overview:
+      "An interactive business intelligence dashboard built in Power BI on over one million e-commerce transactions, using Power Query for data preparation and DAX measures for KPI reporting.",
+    problem:
+      "E-commerce teams need a clear view of revenue, orders, customers and products to spot trends and cancellation patterns. Raw transaction data hides these signals.",
+    tech: ["Power BI", "Power Query", "DAX", "Data Modelling"],
+    dataset: "E-commerce transactions — 1M+ records",
+    features: [
+      "Revenue, order, customer and product KPI cards",
+      "Power Query data cleaning and transformation",
+      "DAX measures for sales and cancellation analysis",
+      "Interactive slicers and drill-downs",
+    ],
+    results: [
+      "Identified sales trends, high-value customers and cancellation patterns across 1M+ transactions.",
+    ],
+    screenshots: [],
+    featured: true,
+  },
+  {
     slug: "retail-banking-risk-fraud-analytics",
     title: "Retail Banking Risk & Fraud Analytics Platform",
     category: "Machine Learning · Risk",
@@ -94,33 +118,6 @@ export const projects: Project[] = [
     repo: "https://github.com/aaris011/Hospital-Emergency-Room-Analytics-Dashboard",
     screenshots: [],
     featured: true,
-  },
-  {
-    slug: "student-performance-analytics-system",
-    title: "Academic Performance Analytics — EduPulse",
-    category: "Full-stack · Analytics",
-    status: "Completed",
-    summary: "Full-stack web app for tracking, analysing and visualising student academic performance.",
-    overview:
-      "EduPulse is a full-stack web application with a Python Flask API and a JavaScript front end for tracking, analysing and visualising student performance — grades, trends, ranks, weak subjects and PDF report cards.",
-    problem:
-      "Educators benefit from spotting students who need support early. This system turns raw marks and attendance into clear performance indicators.",
-    tech: ["Python", "Flask", "SQLAlchemy", "SQLite", "JavaScript", "HTML/CSS", "ReportLab", "Pandas", "SQL", "Excel"],
-    features: [
-      "Add, edit and delete students with dynamic subject marks",
-      "Auto-calculated totals, percentage and grades",
-      "Weak-subject detection and performance trends",
-      "Class-average comparison and rank leaderboard",
-      "Dashboard with KPI cards and charts",
-      "PDF report card export",
-    ],
-    results: [
-      "Python ETL pipeline improved data quality across 300+ student records (~90% null-value reduction).",
-      "Identified a 15–20% score gap between high- and low-attendance students through EDA.",
-      "Excel dashboard tracking 5 KPIs: pass rate, average marks, attendance, subject performance and grade distribution.",
-    ],
-    repo: "https://github.com/aaris011/aaris011-student-performance-analytics-system",
-    screenshots: [],
   },
   {
     slug: "ecommerce-demand-forecasting",

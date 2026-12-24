@@ -14,7 +14,7 @@ export const profile = {
     graduation: "Expected 2028",
   },
   location: "Patna, Bihar, India",
-  goal: "Data Analyst, Business Intelligence and Risk/Fraud Analytics internships — especially in Dubai, UAE from January 2027",
+  goal: "Data Analyst, Business Intelligence and Risk/Fraud Analytics internships from January 2027",
   github: "https://github.com/aaris011",
   githubUser: "aaris011",
   email: "mdaaris76@gmail.com",
