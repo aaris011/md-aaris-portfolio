@@ -28,7 +28,7 @@ function About() {
   return (
     <>
       <PageHeader eyebrow="About me" title="Data, with a" accent="purpose.">
-        I'm {profile.name}, a {profile.education.year.toLowerCase()} {profile.education.degree} student from {profile.location}, focused on turning data into practical business insight.
+        I'm {profile.name}, a {profile.education.year.toLowerCase()} {profile.education.degree} student, focused on turning data into practical business insight.
       </PageHeader>
 
       <Container className="grid gap-6 pb-16 lg:grid-cols-[1fr_1.3fr]">
@@ -50,7 +50,7 @@ function About() {
           <p>
             I've worked on projects in retail banking fraud analytics, SQL-based content analysis, hospital operations dashboards and student performance analytics. My current focus is strengthening my analytical skills and building practical solutions that support data-driven business decisions.
           </p>
-          <p className="text-foreground">Currently seeking {profile.goal}.</p>
+          <p className="text-foreground">My focus is {profile.goal}.</p>
         </div>
       </Container>
 
