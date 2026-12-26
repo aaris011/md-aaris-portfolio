@@ -15,9 +15,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "MD Aaris — Aspiring Data Analyst & Data Science Student" },
-      { name: "description", content: "MD Aaris: Data Science undergraduate building SQL, Excel dashboard and machine learning projects. Open to Data Analyst, BI and Risk/Fraud Analytics internships." },
+      { name: "description", content: "MD Aaris: Data Science undergraduate building SQL, Excel dashboard and machine learning projects. Building SQL, Python and Power BI dashboards and analytics projects." },
       { property: "og:title", content: "MD Aaris — Aspiring Data Analyst" },
-      { property: "og:description", content: "SQL, Excel BI and fraud-detection machine learning projects. Open to internships." },
+      { property: "og:description", content: "SQL, Python, Power BI and fraud-detection machine learning projects." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -59,12 +59,12 @@ function Home() {
       <section className="pb-28">
         <Container>
           <div className="reveal border-t border-border pt-16 text-center md:pt-20">
-            <p className="eyebrow">Open to opportunities</p>
+            <p className="eyebrow">Data Analyst | SQL • Python • Power BI</p>
             <h2 className="mx-auto mt-4 max-w-2xl text-3xl font-semibold tracking-tight text-muted-foreground md:text-5xl">
-              Looking for a data-driven <span className="font-bold italic text-foreground">intern?</span>
+              Let's turn data into <span className="font-bold italic text-foreground">decisions</span>
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-              I'm seeking {profile.goal}. Let's talk about how I can contribute to your team.
+              I build dashboards and analytics projects with SQL, Python and Power BI — from fraud detection on 590,540 transactions to BI reporting on 1M+ e-commerce records.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Button asChild variant="hero" size="xl"><Link to="/contact">Get in touch <ArrowRight /></Link></Button>
