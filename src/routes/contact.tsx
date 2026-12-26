@@ -21,12 +21,12 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Get in touch with MD Aaris about Data Analyst, Business Intelligence or Risk/Fraud Analytics internship opportunities.",
+          "Get in touch with MD Aaris about data analytics, business intelligence and fraud analytics projects.",
       },
       { property: "og:title", content: "Contact MD Aaris" },
       {
         property: "og:description",
-        content: "Reach out about internships and collaborations.",
+        content: "Reach out about projects and collaborations.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -119,7 +119,7 @@ function Contact() {
   return (
     <>
       <PageHeader eyebrow="Contact" title="Let's build something" accent="insightful.">
-        Open to {profile.goal}. I usually reply within a couple of days.
+        I usually reply within a couple of days.
       </PageHeader>
 
       <Container className="grid gap-6 pb-24 lg:grid-cols-[1fr_1.4fr]">
@@ -158,7 +158,7 @@ function Contact() {
           </div>
 
           <Field id="subject" label="Subject" error={errors.subject}>
-            <Input id="subject" name="subject" placeholder="Internship opportunity" maxLength={150} className="h-11 bg-surface" />
+            <Input id="subject" name="subject" placeholder="Subject" maxLength={150} className="h-11 bg-surface" />
           </Field>
 
           <Field id="message" label="Message" error={errors.message}>
